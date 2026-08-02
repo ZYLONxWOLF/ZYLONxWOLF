@@ -1,12 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" preserveAspectRatio="xMidYMid meet">
   <defs>
-    <!-- Background gradient -->
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0A0A0C"/>
       <stop offset="50%" stop-color="#141417"/>
       <stop offset="100%" stop-color="#0A0A0C"/>
     </linearGradient>
-    <!-- Red glow -->
     <radialGradient id="glow" cx="0.85" cy="0.1" r="0.6">
       <stop offset="0%" stop-color="#E10600" stop-opacity="0.35"/>
       <stop offset="100%" stop-color="#E10600" stop-opacity="0"/>
@@ -15,22 +13,14 @@
       <stop offset="0%" stop-color="#8C0400" stop-opacity="0.4"/>
       <stop offset="100%" stop-color="#8C0400" stop-opacity="0"/>
     </radialGradient>
-    <!-- Wolf mark symbol -->
-    <symbol id="wolf" viewBox="0 0 64 64">
-      <polygon points="14,18 22,8 26,22" fill="#E10600"/>
-      <polygon points="50,18 42,8 38,22" fill="#E10600"/>
-      <polygon points="20,22 44,22 50,38 42,54 32,58 22,54 14,38" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
-      <polygon points="26,42 38,42 32,52" fill="#E10600"/>
-      <polygon points="28,22 36,22 32,30" fill="#E10600"/>
-    </symbol>
   </defs>
 
-  <!-- Background layers -->
+  <!-- Background -->
   <rect width="1200" height="320" fill="url(#bg)"/>
   <rect width="1200" height="320" fill="url(#glow)"/>
   <rect width="1200" height="320" fill="url(#glow2)"/>
 
-  <!-- Circuit / grid lines, very subtle -->
+  <!-- Subtle grid lines -->
   <g stroke="#26262C" stroke-width="0.6" fill="none" opacity="0.5">
     <path d="M0 60 L1200 60"/>
     <path d="M0 260 L1200 260"/>
@@ -44,33 +34,48 @@
     <circle cx="780" cy="140" r="1.5"/>
   </g>
 
-  <!-- Diagonal red accent rule (top-left) -->
+  <!-- Top-left red accent -->
   <polygon points="0,0 180,0 0,8" fill="#E10600"/>
 
-  <!-- Wolf mark (left) -->
-  <use href="#wolf" x="80" y="100" width="120" height="120"/>
+  <!-- Two-fang logo mark (left) -->
+  <g transform="translate(80, 90) scale(3)">
+    <polygon points="5,4 14,4 9.5,28" fill="#E10600"/>
+    <polygon points="18,4 27,4 22.5,28" fill="#E10600"/>
+  </g>
 
-  <!-- Wordmark -->
-  <text x="230" y="170" font-family="'Chakra Petch','JetBrains Mono',monospace" font-weight="700" font-size="72" fill="#FFFFFF" letter-spacing="2">
-    <tspan fill="#E10600">DireWolf</tspan><tspan>Systems</tspan>
+  <!-- Identity wordmark -->
+  <text x="230" y="140" font-family="'Chakra Petch','JetBrains Mono',monospace" font-weight="700" font-size="52" fill="#FFFFFF" letter-spacing="1">
+    <tspan fill="#E10600">ZYLON</tspan><tspan> X WOLF</tspan>
+  </text>
+
+  <!-- Role line -->
+  <text x="232" y="172" font-family="'JetBrains Mono',monospace" font-size="18" fill="#8A8A93" letter-spacing="2">
+    security researcher · tool builder · pentester
   </text>
 
   <!-- Tagline -->
-  <text x="232" y="210" font-family="'JetBrains Mono',monospace" font-size="22" fill="#8A8A93" letter-spacing="3">
-    // engineered to outlast. built to break in.
+  <text x="232" y="202" font-family="'JetBrains Mono',monospace" font-size="14" fill="#5A5A63" letter-spacing="1">
+    // break things on purpose. fix them better than you found them.
   </text>
 
-  <!-- Terminal prompt decoration (right) -->
-  <g font-family="'JetBrains Mono',monospace" font-size="14" fill="#5A5A63">
-    <text x="900" y="120">$ whoami</text>
-    <text x="900" y="142" fill="#E4E4E7">ZYLON_X_WOLF</text>
-    <text x="900" y="170" fill="#E10600">$</text>
-    <text x="920" y="170" fill="#E4E4E7">init --mission</text>
-    <text x="900" y="192" fill="#25D366">✓</text>
-    <text x="920" y="192" fill="#E4E4E7">online</text>
-    <text x="990" y="192" fill="#E10600">_</text>
+  <!-- Terminal session (right) -->
+  <g font-family="'JetBrains Mono',monospace" font-size="13">
+    <text x="820" y="100" fill="#E10600">root@direwolf:~#</text>
+    <text x="950" y="100" fill="#E4E4E7">whoami</text>
+    <text x="820" y="122" fill="#E4E4E7">security_researcher</text>
+    <text x="820" y="150" fill="#E10600">root@direwolf:~#</text>
+    <text x="950" y="150" fill="#E4E4E7">scan --target</text>
+    <text x="1070" y="150" fill="#8A8A93">example.com</text>
+    <text x="820" y="172" fill="#25D366">[+]</text>
+    <text x="850" y="172" fill="#E4E4E7">14 subdomains</text>
+    <text x="820" y="192" fill="#E6A700">[!]</text>
+    <text x="850" y="192" fill="#E4E4E7">2 outdated deps</text>
+    <text x="820" y="212" fill="#E10600">[-]</text>
+    <text x="850" y="212" fill="#E4E4E7">1 IDOR confirmed</text>
+    <text x="820" y="238" fill="#E10600">root@direwolf:~#</text>
+    <text x="950" y="238" fill="#25D366">█</text>
   </g>
 
-  <!-- Bottom red accent rule -->
+  <!-- Bottom-right red accent -->
   <polygon points="1020,316 1200,316 1200,320" fill="#E10600"/>
 </svg>

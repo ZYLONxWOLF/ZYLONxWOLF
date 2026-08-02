@@ -1,101 +1,129 @@
 <div align="center">
 
-<!-- Hero banner — DireWolf aesthetic, inline SVG so it works everywhere -->
+<!-- Banner: security researcher aesthetic -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner.svg">
-  <img alt="DireWolf Systems banner" src="assets/banner.svg" width="100%">
+  <img alt="ZYLON X Wolf — security researcher" src="assets/banner.svg" width="100%">
 </picture>
 
-<!-- Terminal-style tagline -->
+<!-- Terminal intro -->
 <pre align="center" style="font-family: 'JetBrains Mono', monospace; color: #8A8A93;">
-<span style="color: #E10600;">$</span> whoami
-<span style="color: #E4E4E7;">ZYLON X Wolf</span> <span style="color: #5A5A63;">// founder · engineer · offensive-security operator</span>
-<span style="color: #E10600;">$</span> init --mission "build_secure_ship"
-<span style="color: #25D366;">✓</span> <span style="color: #E4E4E7;">direwolf_systems online</span> <span style="color: #5A5A63;">// ready when you are</span><span style="color: #E10600;">_</span>
+<span style="color: #E10600;">root@direwolf:~#</span> whoami
+<span style="color: #E4E4E7;">ZYLON X Wolf</span> <span style="color: #5A5A63;">// security researcher · tool builder · pentester</span>
+<span style="color: #E10600;">root@direwolf:~#</span> cat /etc/mission.txt
+<span style="color: #E4E4E7;">break things on purpose. fix them better than you found them.</span>
+<span style="color: #E10600;">root@direwolf:~#</span> <span style="color: #25D366;">█</span>
 </pre>
 
 </div>
 
 ---
 
-### `> whoami` — the short version
+### `> whoami`
 
-I'm the wolf. Not the one you hear — the one you feel right before everything goes silent. I build software the way I'd want it built for me: hardened, accountable, and shipped on time. I also break software on purpose, because the only honest way to test a perimeter is to actually try to get past it.
+Security researcher focused on **offensive tooling, web/application pentesting, and vulnerability research**. I build the tools I wish existed, break the things people ask me to break, and write up what I find so the next person doesn't have to rediscover it.
 
-I run **DireWolf Systems** — a small software house and offensive-security practice. We do three things: web, custom software, and penetration testing. We do them well. We don't outsource your trust.
+I run **[DireWolf Systems](https://github.com/ZYLONxWOLF/direwolf-systems)** — a small operation doing pentest engagements, custom security tooling, and the occasional web/software build when the client needs a team that thinks like an attacker.
 
 <div align="center">
 
 | | |
 |:---|:---|
-| 🐺 **Currently building** | [DireWolf Systems](https://github.com/ZYLONxWOLF/direwolf-systems) — software house × offensive-security |
-| 🛡️ **Focus** | Security-first engineering · Offensive security · Cross-platform delivery |
-| 🌍 **Based in** | Pakistan · working with clients globally |
-| 💬 **Direct line** | [WhatsApp](https://wa.me/923186828063) — under 1hr response, business hours |
-| 📧 **Email** | `hello@direwolfsystems.com` |
-| ⚡ **Status** | `// open to selective engagements` |
+| 🛡️ **Primary focus** | Offensive security · Tool building · Vuln research |
+| 🎯 **Engagement types** | Web/app pentests · Bug bounty triage · Custom Python/Go tooling |
+| 🌍 **Location** | Pakistan · remote-first · global clients |
+| 💬 **Signal** | [WhatsApp](https://wa.me/923186828063) · PGP on request |
+| ⚡ **Status** | `// open to pentest engagements & tool commissions` |
 
 </div>
 
 ---
 
-### `> stack --list` — what I build with
+### `> arsenal --list` — tools & tech
 
 <div align="center">
 
-<!-- Languages & runtimes -->
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+<!-- Languages I build tools in -->
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go">
 <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
 <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
 <br/>
 
-<!-- Web / frontend -->
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind">
-<br/>
-
-<!-- Backend / data -->
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma">
-<img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=swagger&logoColor=white" alt="REST">
-<img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL">
-<br/>
-
-<!-- Mobile / desktop -->
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
-<img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Native">
-<img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white" alt="Swift">
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
-<img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron">
-<img src="https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=black" alt="Tauri">
-<br/>
-
-<!-- Security / ops -->
+<!-- Pentest toolkit -->
 <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali">
 <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite">
 <img src="https://img.shields.io/badge/Nmap-004056?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap">
 <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit">
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark">
+<img src="https://img.shields.io/badge/John_the_Ripper-000000?style=for-the-badge&logo=johntheripper&logoColor=white" alt="John">
+<br/>
+
+<!-- Web / app testing -->
+<img src="https://img.shields.io/badge/OWASP_ZAP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP ZAP">
+<img src="https://img.shields.io/badge/Nuclei-DC382D?style=for-the-badge&logo=nuclei&logoColor=white" alt="Nuclei">
+<img src="https://img.shields.io/badge/SQLMap-4479A1?style=for-the-badge&logo=sqlmap&logoColor=white" alt="SQLMap">
+<img src="https://img.shields.io/badge/Gobuster-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Gobuster">
+<img src="https://img.shields.io/badge/FFuF-E10600?style=for-the-badge&logo=ffuf&logoColor=white" alt="FFuF">
+<img src="https://img.shields.io/badge/Amass-005571?style=for-the-badge&logo=owasp&logoColor=white" alt="Amass">
+<br/>
+
+<!-- Dev / build (for shipping tools) -->
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS">
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux">
+<img src="https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white" alt="Vim">
 
 </div>
 
 ---
 
-### `> stats --show` — the numbers
+### `> methodology --show` — how I approach a target
+
+```
+01  RECON          map the full attack surface before touching it
+02  ENUMERATE      find every door before you start knocking
+03  EXPLOIT        manual-driven, not just scanner output
+04  CHAIN          combine low-severity findings into real attack paths
+05  POST-EXPLOIT   measure real impact, not theoretical "could lead to"
+06  REPORT         reproducible steps + CVSS + concrete remediation
+07  RETEST         confirm the fix actually closes the hole
+```
+
+I don't paste an automated scan into a PDF and call it a pentest. Every finding is manually verified, chained into a realistic attack path, and written up by the person who found it — not handed off to a report writer.
+
+---
+
+### `> focus --areas` — what I actually do
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ZYLONxWOLF&show_icons=true&theme=radical&hide_border=true&bg_color=0A0A0C&title_color=E10600&icon_color=E10600&text_color=E4E4E7&border_color=26262C" alt="ZYLONxWOLF's GitHub stats">
+| Domain | What it covers |
+|:---|:---|
+| 🌐 **Web & API pentesting** | OWASP Top 10, business-logic flaws, IDOR, auth bypass, SSRF, injection, API abuse |
+| 📱 **Application security** | Mobile (iOS/Android), desktop apps, thick-client testing |
+| 🔍 **Vulnerability research** | Targeted product/API research, 0-day-style impact demonstration |
+| 🐛 **Bug bounty triage** | Inbound report triage, deduplication, severity validation, researcher comms |
+| 🔧 **Custom tooling** | Recon scripts, fuzzers, Burp extensions, internal CI security gates (Python/Go) |
+| 🤖 **Automation & bots** | WhatsApp bot development, workflow automation, detection rules |
+
+</div>
+
+---
+
+### `> ethics --disclosure` — the rules I work by
+
+> Every engagement is governed by a written, signed scope-of-work defining exact targets, time windows, allowed techniques, and emergency contacts. I do not test systems I haven't been explicitly authorized to test — no exceptions. Findings are disclosed exclusively to the client under NDA, never sold, never weaponized. If I discover a critical issue outside scope on a third-party system, I follow coordinated responsible disclosure with a reasonable remediation window before any public disclosure. I decline engagements whose intent appears to be surveillance of individuals, suppression of lawful speech, or harm to users — regardless of fee.
+
+---
+
+### `> stats --show`
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ZYLONxWOLF&show_icons=true&theme=radical&hide_border=true&bg_color=0A0A0C&title_color=E10600&icon_color=E10600&text_color=E4E4E7&border_color=26262C" alt="GitHub stats">
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZYLONxWOLF&layout=compact&theme=radical&hide_border=true&bg_color=0A0A0C&title_color=E10600&text_color=E4E4E7&border_color=26262C" alt="Top languages">
 
 <br/>
@@ -108,58 +136,31 @@ I run **DireWolf Systems** — a small software house and offensive-security pra
 
 <br/>
 
-<!-- Activity graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ZYLONxWOLF&theme=redical&hide_border=true&bg_color=0A0A0C&color=E10600&line=E10600&point=FFFFFF&area=true&area_color=E1060040" alt="ZYLONxWOLF's Activity Graph" width="100%">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ZYLONxWOLF&theme=redical&hide_border=true&bg_color=0A0A0C&color=E10600&line=E10600&point=FFFFFF&area=true&area_color=E1060040" alt="Activity Graph" width="100%">
 
 </div>
 
 ---
 
-### `> services --list` — what DireWolf Systems ships
+### `> contact --open`
 
 <div align="center">
 
-| Pillar | What it is | Status |
-|:---:|:---|:---:|
-| 🌐 **[Web Development](https://github.com/ZYLONxWOLF/direwolf-systems/blob/main/web-development.html)** | Business sites, e-commerce, landing pages, web apps | `available` |
-| 💻 **[Software Development](https://github.com/ZYLONxWOLF/direwolf-systems/blob/main/software-development.html)** | Desktop (Win/Mac), mobile (iOS+Android), SaaS | `available` |
-| 🛡️ **[Cybersecurity](https://github.com/ZYLONxWOLF/direwolf-systems/blob/main/cybersecurity.html)** | Pentesting, bug bounty, custom tooling, WhatsApp bots | `available` |
-
-</div>
-
----
-
-### `> values --list` — what I won't compromise on
-
-```
-01  security is the floor, not the ceiling
-02  you own everything we touch — code, keys, docs, day one
-03  direct access to the engineer building it — no account-manager theatre
-04  honest scoping over wishful thinking
-05  offensive ethics, defensive intent — signed scope, every time
-06  boring infrastructure is a feature, not a footnote
-```
-
----
-
-### `> contact --open` — start something
-
-<div align="center">
-
-<a href="https://wa.me/923186828063?text=Hi%20DireWolf%20Systems%2C%20I%27m%20interested%20in%20your%20services.">
+<a href="https://wa.me/923186828063?text=Hi%20DireWolf%20Systems%2C%20I%20need%20a%20pentest.">
   <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
 </a>
 <a href="mailto:hello@direwolfsystems.com">
   <img src="https://img.shields.io/badge/Email-141417?style=for-the-badge&logo=gmail&logoColor=E10600" alt="Email">
 </a>
 <a href="https://github.com/ZYLONxWOLF/direwolf-systems">
-  <img src="https://img.shields.io/badge/Featured_Repo-direwolf--systems-E10600?style=for-the-badge&logo=github&logoColor=white" alt="DireWolf Systems repo">
+  <img src="https://img.shields.io/badge/DireWolf_Systems-repo-E10600?style=for-the-badge&logo=github&logoColor=white" alt="DireWolf Systems repo">
 </a>
 
 <br/><br/>
 
 <pre style="font-family: 'JetBrains Mono', monospace; color: #5A5A63; font-size: 0.85em;">
-// engineered to outlast. built to break in.
+// I am the wolf. Not the one you hear.
+// The one you feel right before everything goes silent.
 </pre>
 
 </div>
@@ -168,8 +169,6 @@ I run **DireWolf Systems** — a small software house and offensive-security pra
 
 <div align="center">
 
-<sub><!-- Visitor counter -->
-<img src="https://komarev.com/ghpvc/?username=ZYLONxWOLF&color=E10600&style=for-the-badge&label=VISITORS" alt="Visitor count">
-</sub>
+<sub><img src="https://komarev.com/ghpvc/?username=ZYLONxWOLF&color=E10600&style=for-the-badge&label=VISITORS" alt="Visitor count"></sub>
 
 </div>
