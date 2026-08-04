@@ -149,9 +149,6 @@ I don't paste an automated scan into a PDF and call it a pentest. Every finding 
 <a href="https://wa.me/923186828063?text=Hi%20DireWolf%20Systems%2C%20I%20need%20a%20pentest.">
   <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
 </a>
-<a href="mailto:hello@direwolfsystems.com">
-  <img src="https://img.shields.io/badge/Email-141417?style=for-the-badge&logo=gmail&logoColor=E10600" alt="Email">
-</a>
 <a href="https://github.com/ZYLONxWOLF/direwolf-systems">
   <img src="https://img.shields.io/badge/DireWolf_Systems-repo-E10600?style=for-the-badge&logo=github&logoColor=white" alt="DireWolf Systems repo">
 </a>
